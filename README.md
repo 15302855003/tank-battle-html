@@ -33,6 +33,29 @@ cd tank-battle-html
 # 用浏览器打开 index.html
 ```
 
+## 📤 上传到 GitHub（手动步骤）
+
+1. 打开 [github.com/new](https://github.com/new) 创建新仓库
+2. 仓库名填写 `tank-battle-html`，选择 **Public**
+3. 不要勾选 "Initialize this repository with a README"
+4. 点击 **Create repository**
+5. 在本地项目文件夹中运行以下命令（将 `YOUR_USERNAME` 替换为你的 GitHub 用户名）：
+
+```bash
+git remote add origin https://github.com/YOUR_USERNAME/tank-battle-html.git
+git branch -M main
+git push -u origin main
+```
+
+或者双击运行 `push-to-github.bat`，按提示修改用户名即可。
+
+## 🌐 开启 GitHub Pages 在线访问
+
+1. 进入仓库的 **Settings → Pages**
+2. 在 **Source** 中选择 **Deploy from a branch**，分支选 `main`，文件夹选 `/ (root)`
+3. 点击 **Save**
+4. 稍等几分钟，即可通过 `https://YOUR_USERNAME.github.io/tank-battle-html/` 在线游玩
+
 ## 📁 文件结构
 
 ```
